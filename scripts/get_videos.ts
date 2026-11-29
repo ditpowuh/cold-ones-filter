@@ -4,6 +4,10 @@ import fs from "fs";
 import path from "path";
 
 const PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLk4cmie-EXn-8DKpwUk6sxKxpH4PUbybn";
+const EXTRA_URLS = [
+  "https://www.youtube.com/watch?v=SUmDxZKniEM"
+];
+
 const OUTPUT_PATH = path.resolve("./public/videos.json");
 const DEFAULT_YTDLP_PATH = "./binaries/yt-dlp.exe";
 const CONCURRENCY = 8;
@@ -48,6 +52,14 @@ interface Video {
   commentCount: number | null;
 }
 
+function timestampFromUploadDate(uploadDate: string | null): number | null {
+  const match = /^(\d{4})(\d{2})(\d{2})$/.exec(uploadDate ?? "");
+  if (!match) {
+    return null;
+  }
+  return Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])) / 1000;
+}
+
 async function fetchVideoDetails(flat: FlatEntry): Promise<Video> {
   const base: Video = {
     id: flat.id,
@@ -64,14 +76,16 @@ async function fetchVideoDetails(flat: FlatEntry): Promise<Video> {
 
   try {
     const info = await ytdlp.getInfoAsync(flat.url);
+    const uploadDate = (info as {upload_date?: string | null}).upload_date ?? null;
+    const exactTimestamp = (info as {timestamp?: number | null}).timestamp ?? null;
     return {
       ...base,
       title: info.title || base.title,
       url: info.webpage_url || base.url,
       thumbnail: info.thumbnail || base.thumbnail,
       duration: info.duration ?? base.duration,
-      uploadDate: (info as {upload_date?: string | null}).upload_date ?? null,
-      timestamp: (info as {timestamp?: number | null}).timestamp ?? null,
+      uploadDate,
+      timestamp: exactTimestamp ?? timestampFromUploadDate(uploadDate),
       viewCount: info.view_count ?? base.viewCount,
       likeCount: (info as {like_count?: number | null}).like_count ?? null,
       commentCount: (info as {comment_count?: number | null}).comment_count ?? null
@@ -80,6 +94,51 @@ async function fetchVideoDetails(flat: FlatEntry): Promise<Video> {
   catch {
     return base;
   }
+}
+
+function extractVideoId(url: string): string | null {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname === "youtu.be") {
+      return parsed.pathname.replace(/^\//, "") || null;
+    }
+    const watchId = parsed.searchParams.get("v");
+    if (watchId) {
+      return watchId;
+    }
+    const pathMatch = parsed.pathname.match(/^\/(?:shorts|embed|live)\/([\w-]+)/);
+    if (pathMatch) {
+      return pathMatch[1];
+    }
+    return null;
+  }
+  catch {
+    return null;
+  }
+}
+
+function buildExtraEntries(existing: FlatEntry[]): FlatEntry[] {
+  const seenIds = new Set(existing.map((entry) => entry.id));
+  const entries: FlatEntry[] = [];
+
+  for (const url of EXTRA_URLS) {
+    const id = extractVideoId(url) ?? url;
+    if (seenIds.has(id)) {
+      console.log(`Skipping extra URL already in playlist: ${url}`);
+      continue;
+    }
+    seenIds.add(id);
+    entries.push({
+      id,
+      title: "Unknown title",
+      duration: null,
+      view_count: null,
+      url,
+      thumbnails: []
+    });
+  }
+
+  return entries;
 }
 
 async function fetchAllVideos(flatEntries: FlatEntry[]): Promise<Video[]> {
@@ -112,8 +171,15 @@ async function main() {
   const flatEntries = (flatInfo.entries ?? []) as unknown as FlatEntry[];
   console.log(`Found ${flatEntries.length} entries!`);
 
+  const extraEntries = buildExtraEntries(flatEntries);
+  if (extraEntries.length > 0) {
+    console.log(`Adding ${extraEntries.length} extra video(s) from EXTRA_URLS.`);
+  }
+
+  const allEntries = [...flatEntries, ...extraEntries];
+
   console.log("Fetching details for each video...");
-  const videos = await fetchAllVideos(flatEntries);
+  const videos = await fetchAllVideos(allEntries);
 
   const payload = {
     videoCount: videos.length,
