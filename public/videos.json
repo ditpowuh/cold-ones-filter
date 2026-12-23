@@ -1,6 +1,6 @@
 {
-  "videoCount": 135,
-  "fetchedAt": "2026-12-19T09:24:14.021Z",
+  "videoCount": 136,
+  "fetchedAt": "2026-12-23T00:36:54.426Z",
   "videos": [
     {
       "id": "AfM2E2umNnc",
@@ -10,8 +10,8 @@
       "duration": 1630,
       "uploadDate": "20250503",
       "timestamp": 1746302405,
-      "viewCount": 2961973,
-      "likeCount": 61830,
+      "viewCount": 2978661,
+      "likeCount": 61899,
       "commentCount": 2000
     },
     {
@@ -22,8 +22,8 @@
       "duration": 2282,
       "uploadDate": "20250419",
       "timestamp": 1745092806,
-      "viewCount": 5621634,
-      "likeCount": 107703,
+      "viewCount": 5639880,
+      "likeCount": 107790,
       "commentCount": 4000
     },
     {
@@ -34,8 +34,8 @@
       "duration": 1864,
       "uploadDate": "20250322",
       "timestamp": 1742671881,
-      "viewCount": 2814705,
-      "likeCount": 65411,
+      "viewCount": 2820279,
+      "likeCount": 65453,
       "commentCount": 4300
     },
     {
@@ -46,8 +46,8 @@
       "duration": 1929,
       "uploadDate": "20250216",
       "timestamp": 1739732410,
-      "viewCount": 3849187,
-      "likeCount": 78889,
+      "viewCount": 3858739,
+      "likeCount": 78940,
       "commentCount": 2400
     },
     {
@@ -58,8 +58,8 @@
       "duration": 1975,
       "uploadDate": "20250111",
       "timestamp": 1736622031,
-      "viewCount": 4368203,
-      "likeCount": 82182,
+      "viewCount": 4380659,
+      "likeCount": 82225,
       "commentCount": 2200
     },
     {
@@ -70,8 +70,8 @@
       "duration": 2301,
       "uploadDate": "20241217",
       "timestamp": 1734462005,
-      "viewCount": 3240468,
-      "likeCount": 67507,
+      "viewCount": 3246392,
+      "likeCount": 67525,
       "commentCount": 2500
     },
     {
@@ -82,8 +82,8 @@
       "duration": 1834,
       "uploadDate": "20241123",
       "timestamp": 1732388429,
-      "viewCount": 4208625,
-      "likeCount": 80312,
+      "viewCount": 4213732,
+      "likeCount": 80337,
       "commentCount": 2600
     },
     {
@@ -94,8 +94,8 @@
       "duration": 1902,
       "uploadDate": "20241110",
       "timestamp": 1731265230,
-      "viewCount": 6226216,
-      "likeCount": 109324,
+      "viewCount": 6239622,
+      "likeCount": 109383,
       "commentCount": 4400
     },
     {
@@ -106,9 +106,9 @@
       "duration": 3377,
       "uploadDate": "20241029",
       "timestamp": 1730228415,
-      "viewCount": 3506849,
-      "likeCount": 85926,
-      "commentCount": 3300
+      "viewCount": 3513506,
+      "likeCount": 85964,
+      "commentCount": 3200
     },
     {
       "id": "GW5sQM2mILA",
@@ -118,8 +118,8 @@
       "duration": 1884,
       "uploadDate": "20241005",
       "timestamp": 1728154806,
-      "viewCount": 4461427,
-      "likeCount": 75695,
+      "viewCount": 4467629,
+      "likeCount": 75718,
       "commentCount": 2900
     },
     {
@@ -130,8 +130,8 @@
       "duration": 3479,
       "uploadDate": "20240922",
       "timestamp": 1727028034,
-      "viewCount": 5231029,
-      "likeCount": 107677,
+      "viewCount": 5237242,
+      "likeCount": 107686,
       "commentCount": 4900
     },
     {
@@ -142,8 +142,8 @@
       "duration": 2242,
       "uploadDate": "20240914",
       "timestamp": 1726344017,
-      "viewCount": 5525818,
-      "likeCount": 100425,
+      "viewCount": 5536640,
+      "likeCount": 100465,
       "commentCount": 3400
     },
     {
@@ -154,8 +154,8 @@
       "duration": 2743,
       "uploadDate": "20240803",
       "timestamp": 1722715206,
-      "viewCount": 5037597,
-      "likeCount": 91839,
+      "viewCount": 5045019,
+      "likeCount": 91873,
       "commentCount": 3700
     },
     {
@@ -166,8 +166,8 @@
       "duration": 1919,
       "uploadDate": "20240720",
       "timestamp": 1721505607,
-      "viewCount": 4104647,
-      "likeCount": 104907,
+      "viewCount": 4110037,
+      "likeCount": 104931,
       "commentCount": 3600
     },
     {
@@ -178,8 +178,8 @@
       "duration": 2192,
       "uploadDate": "20240623",
       "timestamp": 1719165602,
-      "viewCount": 5677027,
-      "likeCount": 107093,
+      "viewCount": 5687911,
+      "likeCount": 107127,
       "commentCount": 3800
     },
     {
@@ -190,8 +190,8 @@
       "duration": 1659,
       "uploadDate": "20240606",
       "timestamp": 1717704019,
-      "viewCount": 2494528,
-      "likeCount": 78174,
+      "viewCount": 2498509,
+      "likeCount": 78190,
       "commentCount": 13000
     },
     {
@@ -202,8 +202,8 @@
       "duration": 3213,
       "uploadDate": "20240516",
       "timestamp": 1715889611,
-      "viewCount": 8670957,
-      "likeCount": 165767,
+      "viewCount": 8678120,
+      "likeCount": 165779,
       "commentCount": 6300
     },
     {
@@ -214,8 +214,8 @@
       "duration": 2271,
       "uploadDate": "20240416",
       "timestamp": 1713297611,
-      "viewCount": 4974619,
-      "likeCount": 157926,
+      "viewCount": 4978969,
+      "likeCount": 157952,
       "commentCount": 3600
     },
     {
@@ -226,8 +226,8 @@
       "duration": 2032,
       "uploadDate": "20240306",
       "timestamp": 1709751625,
-      "viewCount": 6337333,
-      "likeCount": 140824,
+      "viewCount": 6343795,
+      "likeCount": 140851,
       "commentCount": 4200
     },
     {
@@ -238,8 +238,8 @@
       "duration": 1499,
       "uploadDate": "20240224",
       "timestamp": 1708801211,
-      "viewCount": 6182410,
-      "likeCount": 139714,
+      "viewCount": 6195988,
+      "likeCount": 139784,
       "commentCount": 4400
     },
     {
@@ -250,8 +250,8 @@
       "duration": 1281,
       "uploadDate": "20240208",
       "timestamp": 1707418819,
-      "viewCount": 2211573,
-      "likeCount": 64006,
+      "viewCount": 2214384,
+      "likeCount": 64022,
       "commentCount": 1700
     },
     {
@@ -262,8 +262,8 @@
       "duration": 1150,
       "uploadDate": "20240120",
       "timestamp": 1705777219,
-      "viewCount": 5506447,
-      "likeCount": 114583,
+      "viewCount": 5512263,
+      "likeCount": 114592,
       "commentCount": 2200
     },
     {
@@ -274,8 +274,8 @@
       "duration": 1713,
       "uploadDate": "20231223",
       "timestamp": 1703358011,
-      "viewCount": 1499934,
-      "likeCount": 65388,
+      "viewCount": 1502184,
+      "likeCount": 65411,
       "commentCount": 2400
     },
     {
@@ -286,8 +286,8 @@
       "duration": 1454,
       "uploadDate": "20231217",
       "timestamp": 1702839620,
-      "viewCount": 4102681,
-      "likeCount": 96964,
+      "viewCount": 4105969,
+      "likeCount": 96972,
       "commentCount": 2300
     },
     {
@@ -298,8 +298,8 @@
       "duration": 1988,
       "uploadDate": "20231209",
       "timestamp": 1702148414,
-      "viewCount": 5149155,
-      "likeCount": 111182,
+      "viewCount": 5154261,
+      "likeCount": 111206,
       "commentCount": 4800
     },
     {
@@ -310,8 +310,8 @@
       "duration": 1504,
       "uploadDate": "20231201",
       "timestamp": 1701464565,
-      "viewCount": 5798547,
-      "likeCount": 159810,
+      "viewCount": 5803834,
+      "likeCount": 159845,
       "commentCount": 3600
     },
     {
@@ -322,8 +322,8 @@
       "duration": 1794,
       "uploadDate": "20231105",
       "timestamp": 1699210805,
-      "viewCount": 3330209,
-      "likeCount": 83852,
+      "viewCount": 3332126,
+      "likeCount": 83857,
       "commentCount": 2100
     },
     {
@@ -334,8 +334,8 @@
       "duration": 1513,
       "uploadDate": "20231017",
       "timestamp": 1697572806,
-      "viewCount": 2327408,
-      "likeCount": 67165,
+      "viewCount": 2328907,
+      "likeCount": 67173,
       "commentCount": 2300
     },
     {
@@ -346,8 +346,8 @@
       "duration": 1332,
       "uploadDate": "20231008",
       "timestamp": 1696791606,
-      "viewCount": 3276049,
-      "likeCount": 84487,
+      "viewCount": 3279237,
+      "likeCount": 84500,
       "commentCount": 2600
     },
     {
@@ -358,8 +358,8 @@
       "duration": 1393,
       "uploadDate": "20230923",
       "timestamp": 1695499213,
-      "viewCount": 3851157,
-      "likeCount": 78703,
+      "viewCount": 3855435,
+      "likeCount": 78720,
       "commentCount": 1800
     },
     {
@@ -370,8 +370,8 @@
       "duration": 1303,
       "uploadDate": "20230906",
       "timestamp": 1694026820,
-      "viewCount": 4267494,
-      "likeCount": 137506,
+      "viewCount": 4272483,
+      "likeCount": 137538,
       "commentCount": 2500
     },
     {
@@ -382,8 +382,8 @@
       "duration": 1608,
       "uploadDate": "20230817",
       "timestamp": 1692302414,
-      "viewCount": 4750631,
-      "likeCount": 106461,
+      "viewCount": 4757713,
+      "likeCount": 106497,
       "commentCount": 4700
     },
     {
@@ -394,8 +394,8 @@
       "duration": 1173,
       "uploadDate": "20230801",
       "timestamp": 1690916423,
-      "viewCount": 3948652,
-      "likeCount": 102800,
+      "viewCount": 3953768,
+      "likeCount": 102815,
       "commentCount": 2300
     },
     {
@@ -406,8 +406,8 @@
       "duration": 1590,
       "uploadDate": "20230723",
       "timestamp": 1690138822,
-      "viewCount": 2710291,
-      "likeCount": 92199,
+      "viewCount": 2711558,
+      "likeCount": 92207,
       "commentCount": 2600
     },
     {
@@ -418,8 +418,8 @@
       "duration": 1708,
       "uploadDate": "20230617",
       "timestamp": 1687024810,
-      "viewCount": 4127848,
-      "likeCount": 86600,
+      "viewCount": 4131064,
+      "likeCount": 86619,
       "commentCount": 2300
     },
     {
@@ -430,8 +430,8 @@
       "duration": 1623,
       "uploadDate": "20230521",
       "timestamp": 1684699201,
-      "viewCount": 4710445,
-      "likeCount": 98480,
+      "viewCount": 4712956,
+      "likeCount": 98486,
       "commentCount": 3300
     },
     {
@@ -442,8 +442,8 @@
       "duration": 1699,
       "uploadDate": "20230509",
       "timestamp": 1683662400,
-      "viewCount": 6996778,
-      "likeCount": 119431,
+      "viewCount": 7001489,
+      "likeCount": 119443,
       "commentCount": 3100
     },
     {
@@ -454,8 +454,8 @@
       "duration": 1251,
       "uploadDate": "20230415",
       "timestamp": 1681587004,
-      "viewCount": 3487994,
-      "likeCount": 101207,
+      "viewCount": 3493247,
+      "likeCount": 101226,
       "commentCount": 3200
     },
     {
@@ -466,8 +466,8 @@
       "duration": 1648,
       "uploadDate": "20230401",
       "timestamp": 1680379206,
-      "viewCount": 3415825,
-      "likeCount": 112555,
+      "viewCount": 3418950,
+      "likeCount": 112562,
       "commentCount": 2700
     },
     {
@@ -478,8 +478,8 @@
       "duration": 1413,
       "uploadDate": "20230309",
       "timestamp": 1678388417,
-      "viewCount": 3789391,
-      "likeCount": 97138,
+      "viewCount": 3794876,
+      "likeCount": 97154,
       "commentCount": 2500
     },
     {
@@ -490,8 +490,8 @@
       "duration": 1454,
       "uploadDate": "20230228",
       "timestamp": 1677610801,
-      "viewCount": 4904753,
-      "likeCount": 131250,
+      "viewCount": 4908869,
+      "likeCount": 131270,
       "commentCount": 3600
     },
     {
@@ -502,8 +502,8 @@
       "duration": 1738,
       "uploadDate": "20221222",
       "timestamp": 1671735600,
-      "viewCount": 8435498,
-      "likeCount": 189878,
+      "viewCount": 8442760,
+      "likeCount": 189913,
       "commentCount": 4800
     },
     {
@@ -514,8 +514,8 @@
       "duration": 1419,
       "uploadDate": "20221213",
       "timestamp": 1670958014,
-      "viewCount": 3953169,
-      "likeCount": 98531,
+      "viewCount": 3956391,
+      "likeCount": 98543,
       "commentCount": 2200
     },
     {
@@ -526,9 +526,9 @@
       "duration": 1425,
       "uploadDate": "20221130",
       "timestamp": 1669834809,
-      "viewCount": 6382293,
-      "likeCount": 147574,
-      "commentCount": 3900
+      "viewCount": 6386271,
+      "likeCount": 147587,
+      "commentCount": 3800
     },
     {
       "id": "GiZ100Whhdc",
@@ -538,8 +538,8 @@
       "duration": 1365,
       "uploadDate": "20221119",
       "timestamp": 1668884406,
-      "viewCount": 5319423,
-      "likeCount": 118980,
+      "viewCount": 5323710,
+      "likeCount": 118996,
       "commentCount": 2700
     },
     {
@@ -550,8 +550,8 @@
       "duration": 1676,
       "uploadDate": "20221113",
       "timestamp": 1668367805,
-      "viewCount": 3726355,
-      "likeCount": 126715,
+      "viewCount": 3727538,
+      "likeCount": 126721,
       "commentCount": 3500
     },
     {
@@ -562,8 +562,8 @@
       "duration": 1602,
       "uploadDate": "20221011",
       "timestamp": 1665514802,
-      "viewCount": 5897311,
-      "likeCount": 166245,
+      "viewCount": 5900063,
+      "likeCount": 166255,
       "commentCount": 3000
     },
     {
@@ -574,7 +574,7 @@
       "duration": 1080,
       "uploadDate": "20221001",
       "timestamp": 1664651485,
-      "viewCount": 2662987,
+      "viewCount": 2663463,
       "likeCount": 103314,
       "commentCount": 1800
     },
@@ -586,8 +586,8 @@
       "duration": 1222,
       "uploadDate": "20220918",
       "timestamp": 1663527615,
-      "viewCount": 5577851,
-      "likeCount": 141605,
+      "viewCount": 5580922,
+      "likeCount": 141617,
       "commentCount": 3500
     },
     {
@@ -598,8 +598,8 @@
       "duration": 1307,
       "uploadDate": "20220827",
       "timestamp": 1661630406,
-      "viewCount": 4252792,
-      "likeCount": 137555,
+      "viewCount": 4255601,
+      "likeCount": 137567,
       "commentCount": 2400
     },
     {
@@ -610,8 +610,8 @@
       "duration": 2338,
       "uploadDate": "20220818",
       "timestamp": 1660852811,
-      "viewCount": 3293402,
-      "likeCount": 143973,
+      "viewCount": 3293962,
+      "likeCount": 143974,
       "commentCount": 10000
     },
     {
@@ -622,7 +622,7 @@
       "duration": 1382,
       "uploadDate": "20220723",
       "timestamp": 1658606408,
-      "viewCount": 7256974,
+      "viewCount": 7259861,
       "likeCount": 166334,
       "commentCount": 4600
     },
@@ -634,8 +634,8 @@
       "duration": 1687,
       "uploadDate": "20220717",
       "timestamp": 1658088003,
-      "viewCount": 9673498,
-      "likeCount": 226745,
+      "viewCount": 9677905,
+      "likeCount": 226759,
       "commentCount": 9800
     },
     {
@@ -646,8 +646,8 @@
       "duration": 846,
       "uploadDate": "20220709",
       "timestamp": 1657396809,
-      "viewCount": 2511782,
-      "likeCount": 99194,
+      "viewCount": 2512574,
+      "likeCount": 99199,
       "commentCount": 1900
     },
     {
@@ -658,8 +658,8 @@
       "duration": 1055,
       "uploadDate": "20220607",
       "timestamp": 1654632022,
-      "viewCount": 6185972,
-      "likeCount": 166702,
+      "viewCount": 6189981,
+      "likeCount": 166711,
       "commentCount": 3400
     },
     {
@@ -670,8 +670,8 @@
       "duration": 952,
       "uploadDate": "20220522",
       "timestamp": 1653246028,
-      "viewCount": 2178689,
-      "likeCount": 107028,
+      "viewCount": 2179148,
+      "likeCount": 107035,
       "commentCount": 1900
     },
     {
@@ -682,8 +682,8 @@
       "duration": 1363,
       "uploadDate": "20220423",
       "timestamp": 1650744001,
-      "viewCount": 5014154,
-      "likeCount": 176269,
+      "viewCount": 5016276,
+      "likeCount": 176277,
       "commentCount": 3800
     },
     {
@@ -694,8 +694,8 @@
       "duration": 1076,
       "uploadDate": "20220306",
       "timestamp": 1646593201,
-      "viewCount": 7252595,
-      "likeCount": 221188,
+      "viewCount": 7256752,
+      "likeCount": 221202,
       "commentCount": 5900
     },
     {
@@ -706,8 +706,8 @@
       "duration": 1031,
       "uploadDate": "20220220",
       "timestamp": 1645383624,
-      "viewCount": 4548208,
-      "likeCount": 120109,
+      "viewCount": 4550328,
+      "likeCount": 120111,
       "commentCount": 1900
     },
     {
@@ -718,8 +718,8 @@
       "duration": 988,
       "uploadDate": "20220208",
       "timestamp": 1644346840,
-      "viewCount": 2532760,
-      "likeCount": 93484,
+      "viewCount": 2534630,
+      "likeCount": 93488,
       "commentCount": 2500
     },
     {
@@ -730,9 +730,9 @@
       "duration": 1111,
       "uploadDate": "20220112",
       "timestamp": 1642014003,
-      "viewCount": 4447104,
-      "likeCount": null,
-      "commentCount": null
+      "viewCount": 4448959,
+      "likeCount": 141415,
+      "commentCount": 2800
     },
     {
       "id": "xPTsW2nwBVE",
@@ -742,8 +742,8 @@
       "duration": 1111,
       "uploadDate": "20211227",
       "timestamp": 1640631629,
-      "viewCount": 2610149,
-      "likeCount": 93852,
+      "viewCount": 2611003,
+      "likeCount": 93853,
       "commentCount": 1900
     },
     {
@@ -754,8 +754,8 @@
       "duration": 1632,
       "uploadDate": "20211219",
       "timestamp": 1639944808,
-      "viewCount": 2389729,
-      "likeCount": 122415,
+      "viewCount": 2391059,
+      "likeCount": 122426,
       "commentCount": 3100
     },
     {
@@ -766,8 +766,8 @@
       "duration": 2696,
       "uploadDate": "20211208",
       "timestamp": 1638990002,
-      "viewCount": 4763154,
-      "likeCount": 164405,
+      "viewCount": 4763991,
+      "likeCount": 164406,
       "commentCount": 3500
     },
     {
@@ -778,8 +778,8 @@
       "duration": 1001,
       "uploadDate": "20211119",
       "timestamp": 1637359218,
-      "viewCount": 4510366,
-      "likeCount": 142123,
+      "viewCount": 4514957,
+      "likeCount": 142138,
       "commentCount": 2900
     },
     {
@@ -790,8 +790,8 @@
       "duration": 651,
       "uploadDate": "20211027",
       "timestamp": 1635361213,
-      "viewCount": 2403055,
-      "likeCount": 103002,
+      "viewCount": 2403641,
+      "likeCount": 103004,
       "commentCount": 2300
     },
     {
@@ -802,8 +802,8 @@
       "duration": 1064,
       "uploadDate": "20211010",
       "timestamp": 1633892402,
-      "viewCount": 7650281,
-      "likeCount": 205664,
+      "viewCount": 7654484,
+      "likeCount": 205675,
       "commentCount": 4400
     },
     {
@@ -814,8 +814,8 @@
       "duration": 1865,
       "uploadDate": "20210923",
       "timestamp": 1632427209,
-      "viewCount": 11512732,
-      "likeCount": 240594,
+      "viewCount": 11518115,
+      "likeCount": 240603,
       "commentCount": 4900
     },
     {
@@ -826,8 +826,8 @@
       "duration": 670,
       "uploadDate": "20210906",
       "timestamp": 1630958413,
-      "viewCount": 3544508,
-      "likeCount": 121120,
+      "viewCount": 3547196,
+      "likeCount": 121122,
       "commentCount": 3200
     },
     {
@@ -850,8 +850,8 @@
       "duration": 898,
       "uploadDate": "20210804",
       "timestamp": 1628103614,
-      "viewCount": 4776658,
-      "likeCount": 167267,
+      "viewCount": 4778290,
+      "likeCount": 167273,
       "commentCount": 3200
     },
     {
@@ -862,8 +862,8 @@
       "duration": 1123,
       "uploadDate": "20210719",
       "timestamp": 1626721229,
-      "viewCount": 7716069,
-      "likeCount": 194183,
+      "viewCount": 7722569,
+      "likeCount": 194206,
       "commentCount": 6200
     },
     {
@@ -874,8 +874,8 @@
       "duration": 1027,
       "uploadDate": "20210713",
       "timestamp": 1626202810,
-      "viewCount": 3633160,
-      "likeCount": 148106,
+      "viewCount": 3633842,
+      "likeCount": 148102,
       "commentCount": 4500
     },
     {
@@ -886,8 +886,8 @@
       "duration": 916,
       "uploadDate": "20210704",
       "timestamp": 1625425202,
-      "viewCount": 2198095,
-      "likeCount": 119569,
+      "viewCount": 2198875,
+      "likeCount": 119572,
       "commentCount": 2500
     },
     {
@@ -898,8 +898,8 @@
       "duration": 1198,
       "uploadDate": "20210627",
       "timestamp": 1624820429,
-      "viewCount": 5548180,
-      "likeCount": 184478,
+      "viewCount": 5549368,
+      "likeCount": 184482,
       "commentCount": 3400
     },
     {
@@ -910,8 +910,8 @@
       "duration": 782,
       "uploadDate": "20210611",
       "timestamp": 1623438055,
-      "viewCount": 2417469,
-      "likeCount": 127753,
+      "viewCount": 2418173,
+      "likeCount": 127757,
       "commentCount": 2400
     },
     {
@@ -922,8 +922,8 @@
       "duration": 1558,
       "uploadDate": "20210531",
       "timestamp": 1622489401,
-      "viewCount": 5840795,
-      "likeCount": 243850,
+      "viewCount": 5842113,
+      "likeCount": 243856,
       "commentCount": 5000
     },
     {
@@ -934,8 +934,8 @@
       "duration": 1232,
       "uploadDate": "20210521",
       "timestamp": 1621620780,
-      "viewCount": 10587773,
-      "likeCount": 247791,
+      "viewCount": 10592791,
+      "likeCount": 247800,
       "commentCount": 7500
     },
     {
@@ -946,8 +946,8 @@
       "duration": 1114,
       "uploadDate": "20210509",
       "timestamp": 1620590488,
-      "viewCount": 17298214,
-      "likeCount": 456903,
+      "viewCount": 17379888,
+      "likeCount": 457104,
       "commentCount": 19000
     },
     {
@@ -970,8 +970,8 @@
       "duration": 606,
       "uploadDate": "20210421",
       "timestamp": 1619032055,
-      "viewCount": 4031742,
-      "likeCount": 114836,
+      "viewCount": 4033089,
+      "likeCount": 114839,
       "commentCount": 2700
     },
     {
@@ -994,8 +994,8 @@
       "duration": 888,
       "uploadDate": "20210301",
       "timestamp": 1614614670,
-      "viewCount": 2359292,
-      "likeCount": 109987,
+      "viewCount": 2360149,
+      "likeCount": 109991,
       "commentCount": 3300
     },
     {
@@ -1006,8 +1006,8 @@
       "duration": 1027,
       "uploadDate": "20210216",
       "timestamp": 1613502027,
-      "viewCount": 5163715,
-      "likeCount": 136499,
+      "viewCount": 5165513,
+      "likeCount": 136507,
       "commentCount": 4500
     },
     {
@@ -1018,8 +1018,8 @@
       "duration": 943,
       "uploadDate": "20210207",
       "timestamp": 1612724418,
-      "viewCount": 2925947,
-      "likeCount": 111139,
+      "viewCount": 2926691,
+      "likeCount": 111140,
       "commentCount": 2700
     },
     {
@@ -1042,8 +1042,8 @@
       "duration": 1016,
       "uploadDate": "20201224",
       "timestamp": 1608836443,
-      "viewCount": 3950573,
-      "likeCount": 131155,
+      "viewCount": 3957926,
+      "likeCount": 131178,
       "commentCount": 3000
     },
     {
@@ -1054,8 +1054,8 @@
       "duration": 944,
       "uploadDate": "20201210",
       "timestamp": 1607616033,
-      "viewCount": 5037332,
-      "likeCount": 154657,
+      "viewCount": 5043651,
+      "likeCount": 154673,
       "commentCount": 5000
     },
     {
@@ -1066,8 +1066,8 @@
       "duration": 1727,
       "uploadDate": "20201108",
       "timestamp": 1604869212,
-      "viewCount": 4518627,
-      "likeCount": 138973,
+      "viewCount": 4519400,
+      "likeCount": 138971,
       "commentCount": 2900
     },
     {
@@ -1078,8 +1078,8 @@
       "duration": 808,
       "uploadDate": "20201012",
       "timestamp": 1602529921,
-      "viewCount": 3317900,
-      "likeCount": 148327,
+      "viewCount": 3318476,
+      "likeCount": 148324,
       "commentCount": 3500
     },
     {
@@ -1090,8 +1090,8 @@
       "duration": 864,
       "uploadDate": "20200830",
       "timestamp": 1598821127,
-      "viewCount": 3035042,
-      "likeCount": 94160,
+      "viewCount": 3036491,
+      "likeCount": 94164,
       "commentCount": 2000
     },
     {
@@ -1102,8 +1102,8 @@
       "duration": 815,
       "uploadDate": "20200804",
       "timestamp": 1596567689,
-      "viewCount": 2665899,
-      "likeCount": 121803,
+      "viewCount": 2666885,
+      "likeCount": 121806,
       "commentCount": 2900
     },
     {
@@ -1114,7 +1114,7 @@
       "duration": 726,
       "uploadDate": "20200726",
       "timestamp": 1595790063,
-      "viewCount": 6056492,
+      "viewCount": 6059320,
       "likeCount": 169577,
       "commentCount": 3100
     },
@@ -1126,8 +1126,8 @@
       "duration": 814,
       "uploadDate": "20200711",
       "timestamp": 1594497609,
-      "viewCount": 5473178,
-      "likeCount": 153395,
+      "viewCount": 5475823,
+      "likeCount": 153398,
       "commentCount": 2900
     },
     {
@@ -1138,8 +1138,8 @@
       "duration": 684,
       "uploadDate": "20200609",
       "timestamp": 1591729327,
-      "viewCount": 4306821,
-      "likeCount": 123663,
+      "viewCount": 4309194,
+      "likeCount": 123672,
       "commentCount": 2700
     },
     {
@@ -1150,8 +1150,8 @@
       "duration": 1437,
       "uploadDate": "20200526",
       "timestamp": 1590527129,
-      "viewCount": 4023542,
-      "likeCount": 206189,
+      "viewCount": 4024232,
+      "likeCount": 206191,
       "commentCount": 5100
     },
     {
@@ -1174,8 +1174,8 @@
       "duration": 711,
       "uploadDate": "20200206",
       "timestamp": 1581020212,
-      "viewCount": 3402425,
-      "likeCount": 156658,
+      "viewCount": 3402914,
+      "likeCount": 156660,
       "commentCount": 3700
     },
     {
@@ -1186,8 +1186,8 @@
       "duration": 1059,
       "uploadDate": "20191225",
       "timestamp": 1577296815,
-      "viewCount": 3065299,
-      "likeCount": 97570,
+      "viewCount": 3067550,
+      "likeCount": 97590,
       "commentCount": 2000
     },
     {
@@ -1198,8 +1198,8 @@
       "duration": 1718,
       "uploadDate": "20191201",
       "timestamp": 1575226589,
-      "viewCount": 8193101,
-      "likeCount": 184400,
+      "viewCount": 8194637,
+      "likeCount": 184397,
       "commentCount": 5100
     },
     {
@@ -1210,7 +1210,7 @@
       "duration": 2284,
       "uploadDate": "20190917",
       "timestamp": 1568749407,
-      "viewCount": 5803077,
+      "viewCount": 5804063,
       "likeCount": 127700,
       "commentCount": 3100
     },
@@ -1222,7 +1222,7 @@
       "duration": 609,
       "uploadDate": "20181117",
       "timestamp": 1542479066,
-      "viewCount": 1349725,
+      "viewCount": 1349823,
       "likeCount": 45492,
       "commentCount": 1200
     },
@@ -1234,8 +1234,8 @@
       "duration": 1220,
       "uploadDate": "20250518",
       "timestamp": 1747598400,
-      "viewCount": 1240609,
-      "likeCount": 40863,
+      "viewCount": 1243128,
+      "likeCount": 40869,
       "commentCount": 1900
     },
     {
@@ -1246,8 +1246,8 @@
       "duration": 2117,
       "uploadDate": "20250524",
       "timestamp": 1748116801,
-      "viewCount": 3354176,
-      "likeCount": 75511,
+      "viewCount": 3368941,
+      "likeCount": 75567,
       "commentCount": 2400
     },
     {
@@ -1258,8 +1258,8 @@
       "duration": 1718,
       "uploadDate": "20250608",
       "timestamp": 1749412829,
-      "viewCount": 4243072,
-      "likeCount": 91836,
+      "viewCount": 4259553,
+      "likeCount": 91911,
       "commentCount": 5100
     },
     {
@@ -1270,8 +1270,8 @@
       "duration": 2366,
       "uploadDate": "20250629",
       "timestamp": 1751227201,
-      "viewCount": 2721959,
-      "likeCount": 73524,
+      "viewCount": 2724991,
+      "likeCount": 73546,
       "commentCount": 3100
     },
     {
@@ -1282,8 +1282,8 @@
       "duration": 1927,
       "uploadDate": "20250712",
       "timestamp": 1752350437,
-      "viewCount": 4572594,
-      "likeCount": 76673,
+      "viewCount": 4587521,
+      "likeCount": 76740,
       "commentCount": 2600
     },
     {
@@ -1294,8 +1294,8 @@
       "duration": 1487,
       "uploadDate": "20250809",
       "timestamp": 1754769605,
-      "viewCount": 3107425,
-      "likeCount": 73128,
+      "viewCount": 3124084,
+      "likeCount": 73218,
       "commentCount": 2700
     },
     {
@@ -1306,8 +1306,8 @@
       "duration": 2798,
       "uploadDate": "20250830",
       "timestamp": 1756584029,
-      "viewCount": 4478004,
-      "likeCount": 89634,
+      "viewCount": 4495272,
+      "likeCount": 89700,
       "commentCount": 3500
     },
     {
@@ -1318,8 +1318,8 @@
       "duration": 1765,
       "uploadDate": "20250913",
       "timestamp": 1757793601,
-      "viewCount": 2349395,
-      "likeCount": 59940,
+      "viewCount": 2354688,
+      "likeCount": 59977,
       "commentCount": 2200
     },
     {
@@ -1330,8 +1330,8 @@
       "duration": 2102,
       "uploadDate": "20250927",
       "timestamp": 1759003209,
-      "viewCount": 2438354,
-      "likeCount": 62249,
+      "viewCount": 2445364,
+      "likeCount": 62302,
       "commentCount": 3000
     },
     {
@@ -1342,8 +1342,8 @@
       "duration": 1556,
       "uploadDate": "20251011",
       "timestamp": 1760209224,
-      "viewCount": 2869439,
-      "likeCount": 60111,
+      "viewCount": 2877715,
+      "likeCount": 60138,
       "commentCount": 2500
     },
     {
@@ -1354,8 +1354,8 @@
       "duration": 2245,
       "uploadDate": "20251025",
       "timestamp": 1761418829,
-      "viewCount": 3689481,
-      "likeCount": 61240,
+      "viewCount": 3701941,
+      "likeCount": 61291,
       "commentCount": 2300
     },
     {
@@ -1366,8 +1366,8 @@
       "duration": 2590,
       "uploadDate": "20251115",
       "timestamp": 1763233238,
-      "viewCount": 2272818,
-      "likeCount": 75559,
+      "viewCount": 2279334,
+      "likeCount": 75578,
       "commentCount": 2900
     },
     {
@@ -1378,8 +1378,8 @@
       "duration": 1962,
       "uploadDate": "20251128",
       "timestamp": 1764356415,
-      "viewCount": 2939010,
-      "likeCount": 68132,
+      "viewCount": 2959293,
+      "likeCount": 68233,
       "commentCount": 4400
     },
     {
@@ -1390,8 +1390,8 @@
       "duration": 2820,
       "uploadDate": "20251220",
       "timestamp": 1766253600,
-      "viewCount": 3311080,
-      "likeCount": 60514,
+      "viewCount": 3326998,
+      "likeCount": 60583,
       "commentCount": 2600
     },
     {
@@ -1402,8 +1402,8 @@
       "duration": 1558,
       "uploadDate": "20260117",
       "timestamp": 1768676463,
-      "viewCount": 2249185,
-      "likeCount": 67248,
+      "viewCount": 2260050,
+      "likeCount": 67327,
       "commentCount": 3400
     },
     {
@@ -1414,8 +1414,8 @@
       "duration": 1877,
       "uploadDate": "20260131",
       "timestamp": 1769886015,
-      "viewCount": 2652441,
-      "likeCount": 68328,
+      "viewCount": 2660526,
+      "likeCount": 68383,
       "commentCount": 2800
     },
     {
@@ -1426,8 +1426,8 @@
       "duration": 2044,
       "uploadDate": "20260221",
       "timestamp": 1771700429,
-      "viewCount": 3206258,
-      "likeCount": 65461,
+      "viewCount": 3222293,
+      "likeCount": 65534,
       "commentCount": 2900
     },
     {
@@ -1438,8 +1438,8 @@
       "duration": 1815,
       "uploadDate": "20260314",
       "timestamp": 1773514834,
-      "viewCount": 2754209,
-      "likeCount": 69018,
+      "viewCount": 2765596,
+      "likeCount": 69088,
       "commentCount": 2600
     },
     {
@@ -1450,8 +1450,8 @@
       "duration": 2343,
       "uploadDate": "20260328",
       "timestamp": 1774724429,
-      "viewCount": 2470612,
-      "likeCount": 57043,
+      "viewCount": 2478961,
+      "likeCount": 57101,
       "commentCount": 2700
     },
     {
@@ -1462,8 +1462,8 @@
       "duration": 2153,
       "uploadDate": "20260418",
       "timestamp": 1776542424,
-      "viewCount": 3440539,
-      "likeCount": 69589,
+      "viewCount": 3470798,
+      "likeCount": 69752,
       "commentCount": 4000
     },
     {
@@ -1474,8 +1474,8 @@
       "duration": 3809,
       "uploadDate": "20260523",
       "timestamp": 1779566406,
-      "viewCount": 3291544,
-      "likeCount": 62779,
+      "viewCount": 3309803,
+      "likeCount": 62855,
       "commentCount": 3800
     },
     {
@@ -1486,8 +1486,8 @@
       "duration": 1699,
       "uploadDate": "20260607",
       "timestamp": 1780862437,
-      "viewCount": 1930170,
-      "likeCount": 52416,
+      "viewCount": 1952018,
+      "likeCount": 52537,
       "commentCount": 1800
     },
     {
@@ -1498,8 +1498,8 @@
       "duration": 1835,
       "uploadDate": "20260620",
       "timestamp": 1781985618,
-      "viewCount": 2474807,
-      "likeCount": 53233,
+      "viewCount": 2500924,
+      "likeCount": 53385,
       "commentCount": 2100
     },
     {
@@ -1510,8 +1510,8 @@
       "duration": 2527,
       "uploadDate": "20260702",
       "timestamp": 1783022404,
-      "viewCount": 3100778,
-      "likeCount": 68112,
+      "viewCount": 3127445,
+      "likeCount": 68260,
       "commentCount": 5500
     },
     {
@@ -1522,8 +1522,8 @@
       "duration": 1828,
       "uploadDate": "20260725",
       "timestamp": 1785009618,
-      "viewCount": 2688044,
-      "likeCount": 53602,
+      "viewCount": 2717545,
+      "likeCount": 53768,
       "commentCount": 3400
     },
     {
@@ -1534,8 +1534,8 @@
       "duration": 2667,
       "uploadDate": "20260808",
       "timestamp": 1786219210,
-      "viewCount": 2478738,
-      "likeCount": 51333,
+      "viewCount": 2497105,
+      "likeCount": 51416,
       "commentCount": 2600
     },
     {
@@ -1546,8 +1546,8 @@
       "duration": 2259,
       "uploadDate": "20260919",
       "timestamp": 1789848005,
-      "viewCount": 2097969,
-      "likeCount": 45991,
+      "viewCount": 2101747,
+      "likeCount": 46038,
       "commentCount": 2000
     },
     {
@@ -1558,8 +1558,8 @@
       "duration": 1841,
       "uploadDate": "20261010",
       "timestamp": 1791658804,
-      "viewCount": 4734918,
-      "likeCount": 55488,
+      "viewCount": 4757522,
+      "likeCount": 55644,
       "commentCount": 2700
     },
     {
@@ -1570,8 +1570,8 @@
       "duration": 1405,
       "uploadDate": "20261031",
       "timestamp": 1793473220,
-      "viewCount": 2358097,
-      "likeCount": 36279,
+      "viewCount": 2374560,
+      "likeCount": 36444,
       "commentCount": 1500
     },
     {
@@ -1582,8 +1582,8 @@
       "duration": 1308,
       "uploadDate": "20261128",
       "timestamp": 1795892410,
-      "viewCount": 2189348,
-      "likeCount": 32959,
+      "viewCount": 2224163,
+      "likeCount": 33347,
       "commentCount": 1300
     },
     {
@@ -1594,8 +1594,8 @@
       "duration": 4307,
       "uploadDate": "20261208",
       "timestamp": 1796756434,
-      "viewCount": 2218357,
-      "likeCount": 51453,
+      "viewCount": 2342202,
+      "likeCount": 53104,
       "commentCount": 3300
     },
     {
@@ -1606,9 +1606,21 @@
       "duration": 2069,
       "uploadDate": "20261215",
       "timestamp": 1797361221,
-      "viewCount": 1898710,
-      "likeCount": 37099,
-      "commentCount": 2500
+      "viewCount": 2309781,
+      "likeCount": 40914,
+      "commentCount": 2600
+    },
+    {
+      "id": "idL38Mdyb1E",
+      "title": "We Asked 1000 Brands for FREE Products",
+      "url": "https://www.youtube.com/watch?v=idL38Mdyb1E",
+      "thumbnail": "https://i.ytimg.com/vi_webp/idL38Mdyb1E/maxresdefault.webp",
+      "duration": 2772,
+      "uploadDate": "20261222",
+      "timestamp": 1797966015,
+      "viewCount": 384908,
+      "likeCount": 15100,
+      "commentCount": 1200
     },
     {
       "id": "SUmDxZKniEM",
@@ -1618,8 +1630,8 @@
       "duration": 2436,
       "uploadDate": "20261121",
       "timestamp": 1795287621,
-      "viewCount": 2177777,
-      "likeCount": 35722,
+      "viewCount": 2197898,
+      "likeCount": 35971,
       "commentCount": 1900
     }
   ]
